@@ -1,0 +1,121 @@
+@media(max-width:992px){
+
+    nav{
+
+        display:none;
+
+    }
+
+    .signin{
+
+        display:none;
+
+    }
+
+    .signup{
+
+        display:none;
+
+    }
+
+    .language{
+
+        display:none;
+
+    }
+
+    #menuBtn{
+
+        display:block;
+
+    }
+
+    header{
+
+        padding:0 30px;
+
+    }
+
+    .heroContent h2{
+
+        font-size:42px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .movieCard{
+
+        min-width:220px;
+
+        max-width:220px;
+
+    }
+
+    #hero{
+
+        padding:120px 35px;
+
+    }
+
+    .heroContent h2{
+
+        font-size:34px;
+
+    }
+
+    .movieSection h2{
+
+        margin-left:20px;
+
+    }
+
+    .slider{
+
+        padding:0 20px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .movieCard{
+
+        min-width:180px;
+
+        max-width:180px;
+
+    }
+
+    .movieCard img{
+
+        height:260px;
+
+    }
+
+    #searchInput{
+
+        width:90%;
+
+    }
+
+    footer{
+
+        flex-direction:column;
+
+        gap:35px;
+
+        text-align:center;
+
+    }
+
+    .footerCenter{
+
+        flex-direction:column;
+
+    }
+
+}
